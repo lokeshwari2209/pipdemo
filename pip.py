@@ -673,3 +673,57 @@ pipeline {
 
     }
 }
+
+
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+
+git init
+git clone <repository_url>
+
+git status
+git add <file_name>
+git add .
+git commit -m "commit message"
+
+git log
+git log --oneline
+
+git branch
+git branch <branch_name>
+git checkout <branch_name>
+git checkout -b <branch_name>
+
+git merge <branch_name>
+
+git remote add origin <repository_url>
+git remote -v
+
+git push origin <branch_name>
+git push -u origin main
+
+git pull origin main
+git fetch
+
+git diff
+git reset <file_name>
+git reset --hard
+
+git rm <file_name>
+git mv <old_name> <new_name>
+
+git stash
+git stash pop
+
+git tag <tag_name>
+
+git show
+git help
+
+
+
+git clone <repo_url>
+git status
+git add .
+git commit -m "message"
+git push origin main
