@@ -727,3 +727,17 @@ git status
 git add .
 git commit -m "message"
 git push origin main
+
+
+#to modify
+git status
+git add .
+git commit -m "initialmodified"
+git push origin main
+
+
+
+## if any error shows after pushing 
+git pull origin main
+git commit -m "merge"
+git push -u origin main
